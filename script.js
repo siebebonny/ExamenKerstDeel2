@@ -4,4 +4,7 @@ $(".w3-card").mouseenter(function (){
 
 $(".w3-card").mouseleave(function (){
     $(this).removeClass("w3-yellow");
+});
+$("#titel").dbclick(function (){
+    $(this).addClass("w3-yellow");
 })
